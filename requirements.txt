@@ -1,0 +1,5 @@
+behave==1.2.6
+pytest==7.4.0
+python-can==4.3.1
+boto3==1.34.0
+colorama==0.4.6
